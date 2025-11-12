@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Cricket Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interactive Cricket Game</h1>
+        </header>
+        
+        <section id="scoreboard">
+            <div class="team">
+                <h2>Team 1</h2>
+                <div class="score-display" id="team1-score">0</div>
+                <div class="stats-row">
+                    <span>Wickets<strong id="team1-wickets">0</strong></span>
+                    <span>Overs<strong id="team1-overs">0</strong></span>
+                </div>
+            </div>
+            <div class="vs-divider">VS</div>
+            <div class="team">
+                <h2>Team 2</h2>
+                <div class="score-display" id="team2-score">0</div>
+                <div class="stats-row">
+                    <span>Wickets<strong id="team2-wickets">0</strong></span>
+                    <span>Overs<strong id="team2-overs">0</strong></span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="player-stats">
+            <h2>Player Statistics</h2>
+            <div id="player-list">
+                <div class="player-card">
+                    <span class="player-name">Current Batsman</span>
+                    <span class="player-score" id="current-batsman-score">0 runs (0 balls)</span>
+                </div>
+                <div class="player-card">
+                    <span class="player-name">Current Bowler</span>
+                    <span class="player-score" id="current-bowler-stats">0 wickets (0 overs)</span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="commentary">
+            <h2>Commentary</h2>
+            <p id="commentary-text">Game starts now! Click Hit to bat or Bowl to bowl!</p>
+        </section>
+        
+        <section id="game-controls">
+            <button class="btn" id="hit-button">Hit</button>
+            <button class="btn" id="bowl-button">Bowl</button>
+            <button class="btn btn-secondary" id="reset-button">Reset Game</button>
+        </section>
+    </div>
+
+    <div class="game-over-modal" id="game-over-modal">
+        <div class="modal-content">
+            <h2>Game Over!</h2>
+            <p id="game-over-message"></p>
+            <button class="btn" onclick="resetGame()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
